@@ -1,0 +1,63 @@
+{
+  "date": "2026-10-28",
+  "scope": "Training, datasets, preprocessing and evaluation; analysis deferred",
+  "environment": {
+    "python": "3.12.14",
+    "platform": "win32"
+  },
+  "source_files_verified": 48,
+  "data_records_verified_against_current_sources": {
+    "data/sft/train.jsonl.gz": 81121,
+    "data/sft/validation.jsonl.gz": 820,
+    "data/rlvr/rlvr_math_l123.jsonl": 3472,
+    "data/rlvr/rlvr_math_l123_gold50.jsonl": 1736,
+    "data/evaluation/math500.jsonl": 500,
+    "data/commonsense/train.jsonl.gz": 170300,
+    "data/commonsense/validation.jsonl.gz": 120,
+    "data/evaluation/commonsense/boolq.jsonl.gz": 3270,
+    "data/evaluation/commonsense/piqa.jsonl.gz": 1838,
+    "data/evaluation/commonsense/social_i_qa.jsonl.gz": 1954,
+    "data/evaluation/commonsense/hellaswag.jsonl.gz": 10042,
+    "data/evaluation/commonsense/winogrande.jsonl.gz": 1267,
+    "data/evaluation/commonsense/ARC-Easy.jsonl.gz": 2376,
+    "data/evaluation/commonsense/ARC-Challenge.jsonl.gz": 1172,
+    "data/evaluation/commonsense/openbookqa.jsonl.gz": 500
+  },
+  "python_sources_parsed": 47,
+  "unit_tests": {
+    "run": 17,
+    "passed": 16,
+    "skipped": 1,
+    "failures": 0,
+    "errors": 0,
+    "skip_reasons": [
+      "Install training dependencies for the forward/merge check"
+    ]
+  },
+  "launchers": {
+    "train_sft": {
+      "shell_syntax": true,
+      "dry_run": true,
+      "unknown_training_flags": []
+    },
+    "train_commonsense": {
+      "shell_syntax": true,
+      "dry_run": true,
+      "unknown_training_flags": []
+    },
+    "train_rlvr_reference": {
+      "shell_syntax": true,
+      "dry_run": true,
+      "unknown_training_flags": []
+    }
+  },
+  "eval_ifeval_shell_syntax": true,
+  "release_scope_and_credential_pattern_check": true,
+  "not_run": [
+    "Full GPU or distributed training",
+    "Training CLI imports in the current environment",
+    "Clean installation of training dependencies",
+    "Benchmark generation on full models",
+    "Redownload of all SFT sources"
+  ]
+}

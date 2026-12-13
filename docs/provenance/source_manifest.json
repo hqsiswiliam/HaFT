@@ -1,0 +1,385 @@
+{
+  "source_commits": {
+    "hira_s": "77b0fb0715a98d343191697be7661247fae9437d",
+    "hira_s_lite": "eb043bdc09bf2594d7ce1a65ec1ced0a6830d276"
+  },
+  "files": [
+    {
+      "file": "haft/import_utils.py",
+      "source_repository": "hira_s_lite",
+      "source_path": "hira_s/import_utils.py",
+      "source_sha256_lf": "1318f47203ce052affdf2e5a47ea86cfbc9eb0385aa9704a10376ebd261b85cc",
+      "release_sha256_lf": "1318f47203ce052affdf2e5a47ea86cfbc9eb0385aa9704a10376ebd261b85cc",
+      "modified_for_release": false
+    },
+    {
+      "file": "haft/mapping.py",
+      "source_repository": "hira_s_lite",
+      "source_path": "hira_s/mapping.py",
+      "source_sha256_lf": "0ec0466b419cf4223d90e97cbcffb748c916690eb49f6dfbfa79db55666f9568",
+      "release_sha256_lf": "0ec0466b419cf4223d90e97cbcffb748c916690eb49f6dfbfa79db55666f9568",
+      "modified_for_release": false
+    },
+    {
+      "file": "haft/peft_model.py",
+      "source_repository": "hira_s_lite",
+      "source_path": "hira_s/peft_model.py",
+      "source_sha256_lf": "c31e18a78e647f38a9bcaee7cfa0fbf8c4ce766b4cc59e622cadfcec9222eab6",
+      "release_sha256_lf": "ac5324030d978c58a950a7c4e61cf899b5987818678c63dca0179d79f707e7ea",
+      "modified_for_release": true
+    },
+    {
+      "file": "haft/__init__.py",
+      "source_repository": "hira_s_lite",
+      "source_path": "hira_s/__init__.py",
+      "source_sha256_lf": "841b50f1173fde1503f534f240c59bc5d783088bdded7d0fe0b286e84b48f4ee",
+      "release_sha256_lf": "841b50f1173fde1503f534f240c59bc5d783088bdded7d0fe0b286e84b48f4ee",
+      "modified_for_release": false
+    },
+    {
+      "file": "haft/tuners/adaption_prompt.py",
+      "source_repository": "hira_s_lite",
+      "source_path": "hira_s/tuners/adaption_prompt.py",
+      "source_sha256_lf": "96be2f9b0969b84dbbffe7ea1a50997e967b22fbf0f5d90e412b17e6140b15c9",
+      "release_sha256_lf": "96be2f9b0969b84dbbffe7ea1a50997e967b22fbf0f5d90e412b17e6140b15c9",
+      "modified_for_release": false
+    },
+    {
+      "file": "haft/tuners/lora.py",
+      "source_repository": "hira_s_lite",
+      "source_path": "hira_s/tuners/lora.py",
+      "source_sha256_lf": "ab7fcddb0175aba825a01af74bebfdc2b320cf77cd649a9b9fc00f55e8e16b0c",
+      "release_sha256_lf": "be3e452a6e37a3282f742a868b949ed5156f372f8f6c3c890474edc01c5c734f",
+      "modified_for_release": true
+    },
+    {
+      "file": "haft/tuners/prefix_tuning.py",
+      "source_repository": "hira_s_lite",
+      "source_path": "hira_s/tuners/prefix_tuning.py",
+      "source_sha256_lf": "ea4f31a4b210d115a877926babb9c850b1789a36737cebff4a00791d7400d96d",
+      "release_sha256_lf": "ea4f31a4b210d115a877926babb9c850b1789a36737cebff4a00791d7400d96d",
+      "modified_for_release": false
+    },
+    {
+      "file": "haft/tuners/prompt_tuning.py",
+      "source_repository": "hira_s_lite",
+      "source_path": "hira_s/tuners/prompt_tuning.py",
+      "source_sha256_lf": "141071a5db404f500be163fbcfe476e2c6f72ea933d929264585ec3a12c38069",
+      "release_sha256_lf": "141071a5db404f500be163fbcfe476e2c6f72ea933d929264585ec3a12c38069",
+      "modified_for_release": false
+    },
+    {
+      "file": "haft/tuners/p_tuning.py",
+      "source_repository": "hira_s_lite",
+      "source_path": "hira_s/tuners/p_tuning.py",
+      "source_sha256_lf": "db8bbd6a0d5484c93e8e6f68ea4fbeac27cb4a851b26b7feacf16a30a374708f",
+      "release_sha256_lf": "db8bbd6a0d5484c93e8e6f68ea4fbeac27cb4a851b26b7feacf16a30a374708f",
+      "modified_for_release": false
+    },
+    {
+      "file": "haft/tuners/__init__.py",
+      "source_repository": "hira_s_lite",
+      "source_path": "hira_s/tuners/__init__.py",
+      "source_sha256_lf": "b7401e181830e5674675147a0d8468ec48e8799dd391af80a8a02740e604619a",
+      "release_sha256_lf": "b7401e181830e5674675147a0d8468ec48e8799dd391af80a8a02740e604619a",
+      "modified_for_release": false
+    },
+    {
+      "file": "haft/utils/adapters_utils.py",
+      "source_repository": "hira_s_lite",
+      "source_path": "hira_s/utils/adapters_utils.py",
+      "source_sha256_lf": "b396129a50ceae44551d42075b24c4d366eec7f7b2bf5527c1b354326ad19f91",
+      "release_sha256_lf": "b396129a50ceae44551d42075b24c4d366eec7f7b2bf5527c1b354326ad19f91",
+      "modified_for_release": false
+    },
+    {
+      "file": "haft/utils/config.py",
+      "source_repository": "hira_s_lite",
+      "source_path": "hira_s/utils/config.py",
+      "source_sha256_lf": "4ff652e011fa66baf9dfd8a7dc1d522d043783c17f0f0d0a28276069bd4a205b",
+      "release_sha256_lf": "f17d836969b80c69c53885f3de2c74b1ae1e6635a6746eaf0a325c2700d4db59",
+      "modified_for_release": true
+    },
+    {
+      "file": "haft/utils/other.py",
+      "source_repository": "hira_s_lite",
+      "source_path": "hira_s/utils/other.py",
+      "source_sha256_lf": "3adbdecf764fa03c5040005dc449e61ec73ffb8e6bf02b4bcf50abfeaa691c3a",
+      "release_sha256_lf": "3adbdecf764fa03c5040005dc449e61ec73ffb8e6bf02b4bcf50abfeaa691c3a",
+      "modified_for_release": false
+    },
+    {
+      "file": "haft/utils/save_and_load.py",
+      "source_repository": "hira_s_lite",
+      "source_path": "hira_s/utils/save_and_load.py",
+      "source_sha256_lf": "86a02ef463579ab1342b6e4eecea6d88e41593c0aa0d60ec7d897e6865e236d5",
+      "release_sha256_lf": "699ebb8049019c3965a38a5ce9a56c23d888cfcf99be78c4344a67e31c7b921b",
+      "modified_for_release": true
+    },
+    {
+      "file": "haft/utils/__init__.py",
+      "source_repository": "hira_s_lite",
+      "source_path": "hira_s/utils/__init__.py",
+      "source_sha256_lf": "3bea48a3efb46dec0980a01f4cba6b56a6519e586ac857de6e89f915591c1b45",
+      "release_sha256_lf": "3bea48a3efb46dec0980a01f4cba6b56a6519e586ac857de6e89f915591c1b45",
+      "modified_for_release": false
+    },
+    {
+      "file": "training/models.py",
+      "source_repository": "hira_s_lite",
+      "source_path": "models/get_models.py",
+      "source_sha256_lf": "31be91dc8849266176ce9b3407c8254997ebdf5f7c7a84b1bd8c5bcf4219d758",
+      "release_sha256_lf": "41d587870f5adc2b6f99e9d1552374790521e2b50864ac4507316f7e51869da1",
+      "modified_for_release": true
+    },
+    {
+      "file": "training/sft.py",
+      "source_repository": "hira_s_lite",
+      "source_path": "train_sft.py",
+      "source_sha256_lf": "2c4a39084ec4c3b2bc70effe355a2090f1152006a4c72df92619e4e2531977c7",
+      "release_sha256_lf": "ad940930906aacef937f6c6aa44898a2ff9779feedfcec8e9e2c4eb1c2b34f6c",
+      "modified_for_release": true
+    },
+    {
+      "file": "training/grpo.py",
+      "source_repository": "hira_s_lite",
+      "source_path": "train_grpo.py",
+      "source_sha256_lf": "568b257d85977edecda74bd4184b3bd7bc0010e02ae18487e6ff2de01d5f48cc",
+      "release_sha256_lf": "3fd2766a101d907db66e1878fb3fdda337ac56b3290599872ac4ad27bf966d20",
+      "modified_for_release": true
+    },
+    {
+      "file": "training/rewards/math_reward.py",
+      "source_repository": "hira_s_lite",
+      "source_path": "utils/reward_function_example/math_reward.py",
+      "source_sha256_lf": "b062f1fe687879752991bf9ec5a3a838f66ce9907300912d71264fdd6ff97dd4",
+      "release_sha256_lf": "b062f1fe687879752991bf9ec5a3a838f66ce9907300912d71264fdd6ff97dd4",
+      "modified_for_release": false
+    },
+    {
+      "file": "docs/provenance/legacy/eval_math_aimos.py",
+      "source_repository": "hira_s_lite",
+      "source_path": "eval_math_aimos.py",
+      "source_sha256_lf": "83c4c5167d80ba306b498e58780a22b3916221dfd95928723115e23ad77f539a",
+      "release_sha256_lf": "c198f59c47fbc0cf8ee2d67a4d03859cee0304f1e02ca7abad8ce97bf702d212",
+      "modified_for_release": true
+    },
+    {
+      "file": "docs/provenance/legacy/legacy_eval_math.py",
+      "source_repository": "hira_s_lite",
+      "source_path": "example_scripts/eval_math.py",
+      "source_sha256_lf": "9e3c9a75b8b429fcb57cd44dcb3cdc2c28e92839095596e96ff47fc30031f2ca",
+      "release_sha256_lf": "549f44c52f4d1ba3fa4ea243652cd33014a1a7b11665c3add076c46f47c3a2d4",
+      "modified_for_release": true
+    },
+    {
+      "file": "docs/provenance/legacy/commonsense_eval.py",
+      "source_repository": "hira_s_lite",
+      "source_path": "commonsense_eval.py",
+      "source_sha256_lf": "10d6f9c99a12ff38982641ade62a6f2b2ab100b5413135df9fea8c15eb0a3089",
+      "release_sha256_lf": "e6885b0425a92f9dd89f1ff48891b8591221a2f2e06d392e0d7af8c4120575fc",
+      "modified_for_release": true
+    },
+    {
+      "file": "docs/provenance/legacy/inference.py",
+      "source_repository": "hira_s_lite",
+      "source_path": "inference.py",
+      "source_sha256_lf": "4589a23af2b20fa447365003612ea131bdd73e40b8c7ba2530d7fbfcc4cf7e49",
+      "release_sha256_lf": "09fd00575a5eccaf21ec3cf64dd711cc92a3939861f86b4483cfa066771d1205",
+      "modified_for_release": true
+    },
+    {
+      "file": "docs/provenance/legacy/format_llama_sft.py",
+      "source_repository": "hira_s",
+      "source_path": "utils_scripts/format_llama_sft.py",
+      "source_sha256_lf": "b158d35b98d5c0296adfc0143a96dca3b4d83cdc9917c0ef95ecd270f386f7b5",
+      "release_sha256_lf": "b158d35b98d5c0296adfc0143a96dca3b4d83cdc9917c0ef95ecd270f386f7b5",
+      "modified_for_release": false
+    },
+    {
+      "file": "docs/provenance/legacy/do_train_val_test_split.py",
+      "source_repository": "hira_s",
+      "source_path": "data_file/llm_adapt/commonsense_170k/do_train_val_test_split.py",
+      "source_sha256_lf": "bc0b99b448e64c273cabdef436f4aa6e3d3ad151b6ad89df5d09d49c32014db3",
+      "release_sha256_lf": "bc0b99b448e64c273cabdef436f4aa6e3d3ad151b6ad89df5d09d49c32014db3",
+      "modified_for_release": false
+    },
+    {
+      "file": "docs/provenance/legacy/download_rlvr_math.py",
+      "source_repository": "hira_s_lite",
+      "source_path": "utils/download_rlvr_math.py",
+      "source_sha256_lf": "13463fb8315cd631aa96c0b7be2634dce74303e70d19297a4c04e9611d2e226b",
+      "release_sha256_lf": "13463fb8315cd631aa96c0b7be2634dce74303e70d19297a4c04e9611d2e226b",
+      "modified_for_release": false
+    },
+    {
+      "file": "docs/provenance/legacy/download_math_eval.py",
+      "source_repository": "hira_s_lite",
+      "source_path": "utils/download_math_eval.py",
+      "source_sha256_lf": "ed98e4f7edcc2e2b5a8d61616e2207000af14c8ea08131317c453cc649e24295",
+      "release_sha256_lf": "ed98e4f7edcc2e2b5a8d61616e2207000af14c8ea08131317c453cc649e24295",
+      "modified_for_release": false
+    },
+    {
+      "file": "configs/deepspeed/ds_config_bf16_z2.json",
+      "source_repository": "hira_s_lite",
+      "source_path": "ds_configs/ds_config_bf16_z2.json",
+      "source_sha256_lf": "94f18d7f341aba38b1f0733acb313dbae9d05a80c229d1692db8a93ee05ca9f1",
+      "release_sha256_lf": "94f18d7f341aba38b1f0733acb313dbae9d05a80c229d1692db8a93ee05ca9f1",
+      "modified_for_release": false
+    },
+    {
+      "file": "configs/deepspeed/ds_config_bf16_z2_bench.json",
+      "source_repository": "hira_s_lite",
+      "source_path": "ds_configs/ds_config_bf16_z2_bench.json",
+      "source_sha256_lf": "4142dd9f9de493d4fc4896feef1908c352e864477bcdbb8c904628815e271681",
+      "release_sha256_lf": "4142dd9f9de493d4fc4896feef1908c352e864477bcdbb8c904628815e271681",
+      "modified_for_release": false
+    },
+    {
+      "file": "configs/deepspeed/ds_config_bf16_z3.json",
+      "source_repository": "hira_s_lite",
+      "source_path": "ds_configs/ds_config_bf16_z3.json",
+      "source_sha256_lf": "033942b23255bc64b4aae7cff4cd37d25c99efeb2971807fcb8d7aae294c5402",
+      "release_sha256_lf": "033942b23255bc64b4aae7cff4cd37d25c99efeb2971807fcb8d7aae294c5402",
+      "modified_for_release": false
+    },
+    {
+      "file": "configs/deepspeed/ds_config_bf16_z3_bench.json",
+      "source_repository": "hira_s_lite",
+      "source_path": "ds_configs/ds_config_bf16_z3_bench.json",
+      "source_sha256_lf": "238666124b5b6edecd496146ee3df5a3738baa5832ecfe9eb6a9799f9ec052db",
+      "release_sha256_lf": "238666124b5b6edecd496146ee3df5a3738baa5832ecfe9eb6a9799f9ec052db",
+      "modified_for_release": false
+    },
+    {
+      "file": "configs/deepspeed/ds_config_bf16_z3_offload_bench.json",
+      "source_repository": "hira_s_lite",
+      "source_path": "ds_configs/ds_config_bf16_z3_offload_bench.json",
+      "source_sha256_lf": "9f6d290383c4827562c2035a77a024fc28ccef286e9ce8cafb4e556da8e87142",
+      "release_sha256_lf": "9f6d290383c4827562c2035a77a024fc28ccef286e9ce8cafb4e556da8e87142",
+      "modified_for_release": false
+    },
+    {
+      "file": "configs/deepspeed/ds_config_bf16_z3_offload_nopin_bench.json",
+      "source_repository": "hira_s_lite",
+      "source_path": "ds_configs/ds_config_bf16_z3_offload_nopin_bench.json",
+      "source_sha256_lf": "87fc42dc620a833b96566918572a19a86e3d69c71a23c8be332afefdfd11e2f1",
+      "release_sha256_lf": "87fc42dc620a833b96566918572a19a86e3d69c71a23c8be332afefdfd11e2f1",
+      "modified_for_release": false
+    },
+    {
+      "file": "configs/deepspeed/ds_config_fp16_tune.json",
+      "source_repository": "hira_s_lite",
+      "source_path": "ds_configs/ds_config_fp16_tune.json",
+      "source_sha256_lf": "e5f1832bddbc5c34bfff2f855cc67494b3354bc313ea9b3e38a90f3dcabdca30",
+      "release_sha256_lf": "e5f1832bddbc5c34bfff2f855cc67494b3354bc313ea9b3e38a90f3dcabdca30",
+      "modified_for_release": false
+    },
+    {
+      "file": "configs/deepspeed/ds_config_fp16_z0.json",
+      "source_repository": "hira_s_lite",
+      "source_path": "ds_configs/ds_config_fp16_z0.json",
+      "source_sha256_lf": "43fdacc19863ff2b82981a7cb91a024d2119ae29bc9c71032c020e86d5c02503",
+      "release_sha256_lf": "43fdacc19863ff2b82981a7cb91a024d2119ae29bc9c71032c020e86d5c02503",
+      "modified_for_release": false
+    },
+    {
+      "file": "configs/deepspeed/ds_config_fp16_z1.json",
+      "source_repository": "hira_s_lite",
+      "source_path": "ds_configs/ds_config_fp16_z1.json",
+      "source_sha256_lf": "7ac290233867c4a578188c685705c7f1eae677afdcec37f30313a57c4d27311e",
+      "release_sha256_lf": "7ac290233867c4a578188c685705c7f1eae677afdcec37f30313a57c4d27311e",
+      "modified_for_release": false
+    },
+    {
+      "file": "configs/deepspeed/ds_config_fp16_z2.json",
+      "source_repository": "hira_s_lite",
+      "source_path": "ds_configs/ds_config_fp16_z2.json",
+      "source_sha256_lf": "7a154d6024cee5c014a06caee686581ccd47ed9341bf323188d4dd35776b240e",
+      "release_sha256_lf": "7a154d6024cee5c014a06caee686581ccd47ed9341bf323188d4dd35776b240e",
+      "modified_for_release": false
+    },
+    {
+      "file": "configs/deepspeed/ds_config_fp16_z2_bench.json",
+      "source_repository": "hira_s_lite",
+      "source_path": "ds_configs/ds_config_fp16_z2_bench.json",
+      "source_sha256_lf": "8a4f0e4d99f309145537cc00dca88353dfdfacd03e146d39630d6e9c1383f434",
+      "release_sha256_lf": "8a4f0e4d99f309145537cc00dca88353dfdfacd03e146d39630d6e9c1383f434",
+      "modified_for_release": false
+    },
+    {
+      "file": "configs/deepspeed/ds_config_fp16_z3.json",
+      "source_repository": "hira_s_lite",
+      "source_path": "ds_configs/ds_config_fp16_z3.json",
+      "source_sha256_lf": "3f1e98e8e8c0471f30ab9c96cd5ccf9a24b2c75a23a0b57b093b96d790180f24",
+      "release_sha256_lf": "3f1e98e8e8c0471f30ab9c96cd5ccf9a24b2c75a23a0b57b093b96d790180f24",
+      "modified_for_release": false
+    },
+    {
+      "file": "configs/deepspeed/ds_config_fp16_z3pp.json",
+      "source_repository": "hira_s_lite",
+      "source_path": "ds_configs/ds_config_fp16_z3pp.json",
+      "source_sha256_lf": "89adadc9bbad71f4a42b98dbaac8c23a7b5990e2373c4bf2df709f0dbe0e6afd",
+      "release_sha256_lf": "89adadc9bbad71f4a42b98dbaac8c23a7b5990e2373c4bf2df709f0dbe0e6afd",
+      "modified_for_release": false
+    },
+    {
+      "file": "configs/deepspeed/ds_config_fp16_z3_bench.json",
+      "source_repository": "hira_s_lite",
+      "source_path": "ds_configs/ds_config_fp16_z3_bench.json",
+      "source_sha256_lf": "3fb8b225c8069f1ce278dd275772769d422a4334125e6d52af6404da4d4f647b",
+      "release_sha256_lf": "3fb8b225c8069f1ce278dd275772769d422a4334125e6d52af6404da4d4f647b",
+      "modified_for_release": false
+    },
+    {
+      "file": "configs/deepspeed/ds_config_fp16_z3_offload_bench.json",
+      "source_repository": "hira_s_lite",
+      "source_path": "ds_configs/ds_config_fp16_z3_offload_bench.json",
+      "source_sha256_lf": "0132be7b26330d258599a53d0dc512a70bc967aa5d728f35c09e36698a8137fe",
+      "release_sha256_lf": "0132be7b26330d258599a53d0dc512a70bc967aa5d728f35c09e36698a8137fe",
+      "modified_for_release": false
+    },
+    {
+      "file": "configs/deepspeed/ds_config_tune.json",
+      "source_repository": "hira_s_lite",
+      "source_path": "ds_configs/ds_config_tune.json",
+      "source_sha256_lf": "cb946591ab33c47716a42a13cafc6bec16534e9955444f72ea749daf8b1a6580",
+      "release_sha256_lf": "cb946591ab33c47716a42a13cafc6bec16534e9955444f72ea749daf8b1a6580",
+      "modified_for_release": false
+    },
+    {
+      "file": "configs/deepspeed/ds_config_z0.json",
+      "source_repository": "hira_s_lite",
+      "source_path": "ds_configs/ds_config_z0.json",
+      "source_sha256_lf": "d6fd5fdfc1247d6254ebca973b675e1ba412968623ed61ce6109d27a1245e37e",
+      "release_sha256_lf": "d6fd5fdfc1247d6254ebca973b675e1ba412968623ed61ce6109d27a1245e37e",
+      "modified_for_release": false
+    },
+    {
+      "file": "configs/deepspeed/ds_config_z1.json",
+      "source_repository": "hira_s_lite",
+      "source_path": "ds_configs/ds_config_z1.json",
+      "source_sha256_lf": "2a15f8902358a16f0a9b360008dc24bf8518e72d72ec45023e9b7cb419a81b08",
+      "release_sha256_lf": "2a15f8902358a16f0a9b360008dc24bf8518e72d72ec45023e9b7cb419a81b08",
+      "modified_for_release": false
+    },
+    {
+      "file": "configs/deepspeed/ds_config_z2.json",
+      "source_repository": "hira_s_lite",
+      "source_path": "ds_configs/ds_config_z2.json",
+      "source_sha256_lf": "8af553d1d8db79dd545afa837fa1f896a396675214e7210c48f5540f897a8dd1",
+      "release_sha256_lf": "8af553d1d8db79dd545afa837fa1f896a396675214e7210c48f5540f897a8dd1",
+      "modified_for_release": false
+    },
+    {
+      "file": "configs/deepspeed/ds_config_z3.json",
+      "source_repository": "hira_s_lite",
+      "source_path": "ds_configs/ds_config_z3.json",
+      "source_sha256_lf": "a6defb08250fdd10fc30b86dff87b46cb3911305a23d0244f8a678a3f39bf458",
+      "release_sha256_lf": "a6defb08250fdd10fc30b86dff87b46cb3911305a23d0244f8a678a3f39bf458",
+      "modified_for_release": false
+    }
+  ],
+  "source_status": "Commit IDs identify inspected repository HEADs; source hashes identify the actual copied working-tree files, which may include local changes. HEAD alone is not a guarantee of byte identity."
+}

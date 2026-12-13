@@ -1,0 +1,1 @@
+"""Explicit, inspectable evaluation protocols."""

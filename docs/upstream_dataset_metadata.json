@@ -1,0 +1,374 @@
+[
+  {
+    "id": "tatsu-lab/alpaca",
+    "url": "https://huggingface.co/api/datasets/tatsu-lab/alpaca",
+    "sha": "dce01c9b08f87459cf36a430d809084718273017",
+    "cardData": {
+      "license": "cc-by-nc-4.0"
+    }
+  },
+  {
+    "id": "teknium/GPTeacher-General-Instruct",
+    "url": "https://huggingface.co/api/datasets/teknium/GPTeacher-General-Instruct",
+    "sha": "b53b4e41539ee081817d5192586accc112491ffb",
+    "cardData": {
+      "license": "mit"
+    }
+  },
+  {
+    "id": "Open-Orca/OpenOrca",
+    "url": "https://huggingface.co/api/datasets/Open-Orca/OpenOrca",
+    "sha": "e9c87b4abb2609913751f9b26553fdb9c061796c",
+    "cardData": {
+      "license": "mit"
+    }
+  },
+  {
+    "id": "databricks/databricks-dolly-15k",
+    "url": "https://huggingface.co/api/datasets/databricks/databricks-dolly-15k",
+    "sha": "bdd27f4d94b9c1f951818a7da7fd7aeea5dbff1a",
+    "cardData": {
+      "license": "cc-by-sa-3.0"
+    }
+  },
+  {
+    "id": "garage-bAInd/Open-Platypus",
+    "url": "https://huggingface.co/api/datasets/garage-bAInd/Open-Platypus",
+    "sha": "37141edbdb7826378cce118c46a109b813e1f038",
+    "cardData": {
+      "dataset_info": {
+        "features": [
+          {
+            "name": "input",
+            "dtype": "string"
+          },
+          {
+            "name": "output",
+            "dtype": "string"
+          },
+          {
+            "name": "instruction",
+            "dtype": "string"
+          },
+          {
+            "name": "data_source",
+            "dtype": "string"
+          }
+        ],
+        "splits": [
+          {
+            "name": "train",
+            "num_bytes": 30776452,
+            "num_examples": 24926
+          }
+        ],
+        "download_size": 15565850,
+        "dataset_size": 30776452
+      }
+    }
+  },
+  {
+    "id": "DigitalLearningGmbH/MATH-lighteval",
+    "url": "https://huggingface.co/api/datasets/DigitalLearningGmbH/MATH-lighteval",
+    "sha": "0530c78699ea5e8eb5530600900e1f328b48acad",
+    "cardData": {
+      "license": "mit",
+      "dataset_info": [
+        {
+          "config_name": "algebra",
+          "features": [
+            {
+              "name": "problem",
+              "dtype": "string"
+            },
+            {
+              "name": "level",
+              "dtype": "string"
+            },
+            {
+              "name": "solution",
+              "dtype": "string"
+            },
+            {
+              "name": "type",
+              "dtype": "string"
+            }
+          ],
+          "splits": [
+            {
+              "name": "train",
+              "num_bytes": 955021,
+              "num_examples": 1744
+            },
+            {
+              "name": "test",
+              "num_bytes": 648291,
+              "num_examples": 1187
+            }
+          ],
+          "download_size": 858300,
+          "dataset_size": 1603312
+        },
+        {
+          "config_name": "counting_and_probability",
+          "features": [
+            {
+              "name": "problem",
+              "dtype": "string"
+            },
+            {
+              "name": "level",
+              "dtype": "string"
+            },
+            {
+              "name": "solution",
+              "dtype": "string"
+            },
+            {
+              "name": "type",
+              "dtype": "string"
+            }
+          ],
+          "splits": [
+            {
+              "name": "train",
+              "num_bytes": 667385,
+              "num_examples": 771
+            },
+            {
+              "name": "test",
+              "num_bytes": 353803,
+              "num_examples": 474
+            }
+          ],
+          "download_size": 504386,
+          "dataset_size": 1021188
+        },
+        {
+          "config_name": "default",
+          "features": [
+            {
+              "name": "problem",
+              "dtype": "string"
+            },
+            {
+              "name": "level",
+              "dtype": "string"
+            },
+            {
+              "name": "solution",
+              "dtype": "string"
+            },
+            {
+              "name": "type",
+              "dtype": "string"
+            }
+          ],
+          "splits": [
+            {
+              "name": "train",
+              "num_bytes": 5984772,
+              "num_examples": 7500
+            },
+            {
+              "name": "test",
+              "num_bytes": 3732833,
+              "num_examples": 5000
+            }
+          ],
+          "download_size": 4848021,
+          "dataset_size": 9717605
+        },
+        {
+          "config_name": "geometry",
+          "features": [
+            {
+              "name": "problem",
+              "dtype": "string"
+            },
+            {
+              "name": "level",
+              "dtype": "string"
+            },
+            {
+              "name": "solution",
+              "dtype": "string"
+            },
+            {
+              "name": "type",
+              "dtype": "string"
+            }
+          ],
+          "splits": [
+            {
+              "name": "train",
+              "num_bytes": 1077241,
+              "num_examples": 870
+            },
+            {
+              "name": "test",
+              "num_bytes": 523126,
+              "num_examples": 479
+            }
+          ],
+          "download_size": 813223,
+          "dataset_size": 1600367
+        },
+        {
+          "config_name": "intermediate_algebra",
+          "features": [
+            {
+              "name": "problem",
+              "dtype": "string"
+            },
+            {
+              "name": "level",
+              "dtype": "string"
+            },
+            {
+              "name": "solution",
+              "dtype": "string"
+            },
+            {
+              "name": "type",
+              "dtype": "string"
+            }
+          ],
+          "splits": [
+            {
+              "name": "train",
+              "num_bytes": 1157476,
+              "num_examples": 1295
+            },
+            {
+              "name": "test",
+              "num_bytes": 795070,
+              "num_examples": 903
+            }
+          ],
+          "download_size": 969951,
+          "dataset_size": 1952546
+        },
+        {
+          "config_name": "number_theory",
+          "features": [
+            {
+              "name": "problem",
+              "dtype": "string"
+            },
+            {
+              "name": "level",
+              "dtype": "string"
+            },
+            {
+              "name": "solution",
+              "dtype": "string"
+            },
+            {
+              "name": "type",
+              "dtype": "string"
+            }
+          ],
+          "splits": [
+            {
+              "name": "train",
+              "num_bytes": 595793,
+              "num_examples": 869
+            },
+            {
+              "name": "test",
+              "num_bytes": 349455,
+              "num_examples": 540
+            }
+          ],
+          "download_size": 490656,
+          "dataset_size": 945248
+        },
+        {
+          "config_name": "prealgebra",
+          "features": [
+            {
+              "name": "problem",
+              "dtype": "string"
+            },
+            {
+              "name": "level",
+              "dtype": "string"
+            },
+            {
+              "name": "solution",
+              "dtype": "string"
+            },
+            {
+              "name": "type",
+              "dtype": "string"
+            }
+          ],
+          "splits": [
+            {
+              "name": "train",
+              "num_bytes": 715611,
+              "num_examples": 1205
+            },
+            {
+              "name": "test",
+              "num_bytes": 510195,
+              "num_examples": 871
+            }
+          ],
+          "download_size": 651355,
+          "dataset_size": 1225806
+        },
+        {
+          "config_name": "precalculus",
+          "features": [
+            {
+              "name": "problem",
+              "dtype": "string"
+            },
+            {
+              "name": "level",
+              "dtype": "string"
+            },
+            {
+              "name": "solution",
+              "dtype": "string"
+            },
+            {
+              "name": "type",
+              "dtype": "string"
+            }
+          ],
+          "splits": [
+            {
+              "name": "train",
+              "num_bytes": 816245,
+              "num_examples": 746
+            },
+            {
+              "name": "test",
+              "num_bytes": 552893,
+              "num_examples": 546
+            }
+          ],
+          "download_size": 595986,
+          "dataset_size": 1369138
+        }
+      ]
+    }
+  },
+  {
+    "id": "HuggingFaceH4/MATH-500",
+    "url": "https://huggingface.co/api/datasets/HuggingFaceH4/MATH-500",
+    "sha": "6e4ed1a2a79af7d8630a6b768ec859cb5af4d3be",
+    "cardData": {}
+  },
+  {
+    "id": "google/IFEval",
+    "url": "https://huggingface.co/api/datasets/google/IFEval",
+    "sha": "966cd89545d6b6acfd7638bc708b98261ca58e84",
+    "cardData": {
+      "license": "apache-2.0"
+    }
+  }
+]

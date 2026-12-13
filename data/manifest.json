@@ -1,0 +1,301 @@
+{
+  "format": 1,
+  "canonical_encoding": "UTF-8 JSONL, sorted keys, compact separators, LF",
+  "datasets": [
+    {
+      "path": "data/sft/train.jsonl.gz",
+      "records": 81121,
+      "sha256": "07fd8421c0463afc74db133819281c39f630d805f6c3ff389367dcdcb410bd27",
+      "canonical_records_sha256": "b522f43986e9190aa64bdb927b3e3e97f35450a37ecb5dca426613081821c703",
+      "materialize_as": "data_file/sft_llama3/train.json",
+      "source_repository": "hira_s",
+      "source_path": "data_file/sft_llama3/train.json",
+      "source_url": "docs/DATASETS.md#instruction-following",
+      "source_counts": {
+        "gpteacher": 12230,
+        "alpaca": 21593,
+        "openorca": 27176,
+        "dolly": 9072,
+        "platypus": 11050
+      },
+      "fields": [
+        "ans_len",
+        "input",
+        "response",
+        "seq_len",
+        "source"
+      ]
+    },
+    {
+      "path": "data/sft/validation.jsonl.gz",
+      "records": 820,
+      "sha256": "38b8ab1c3efa2859fcb9f81c332b8ce70710eb392d9b0d6b6be41ed53f1d8bde",
+      "canonical_records_sha256": "66ec017a2aa384a37094217a2c51f9f06029c3cd8b96a239aa8a088c7a2a5a9a",
+      "materialize_as": "data_file/sft_llama3/validation.json",
+      "source_repository": "hira_s",
+      "source_path": "data_file/sft_llama3/validation.json",
+      "source_url": "docs/DATASETS.md#instruction-following",
+      "source_counts": {
+        "alpaca": 216,
+        "openorca": 296,
+        "gpteacher": 117,
+        "dolly": 80,
+        "platypus": 111
+      },
+      "fields": [
+        "ans_len",
+        "input",
+        "response",
+        "seq_len",
+        "source"
+      ]
+    },
+    {
+      "path": "data/rlvr/rlvr_math_l123.jsonl",
+      "records": 3472,
+      "sha256": "c310a9aee3fc4b0b01b59a358571a43cbc45710610ada229eff49497402855bd",
+      "canonical_records_sha256": "cec4fe080343716813db8a2da6380ba9ff04cb74aabc19c75de9a4aff4b3c41a",
+      "materialize_as": "data_file/rlvr/rlvr_math_l123.jsonl",
+      "source_repository": "hira_s_lite",
+      "source_path": "data_file/rlvr/rlvr_math_l123.jsonl",
+      "source_url": "https://huggingface.co/datasets/DigitalLearningGmbH/MATH-lighteval",
+      "source_counts": {
+        "unspecified": 3472
+      },
+      "fields": [
+        "answer",
+        "level",
+        "question",
+        "type"
+      ]
+    },
+    {
+      "path": "data/rlvr/rlvr_math_l123_gold50.jsonl",
+      "records": 1736,
+      "sha256": "ab0f2c34adc82a78375361d2960540fe4807a0f965cb4b28c2356082a3eb0290",
+      "canonical_records_sha256": "8caabe0ac7c49dfffc179132212712db41ba75650ea5a76102b58c3a3e9250bf",
+      "materialize_as": "data_file/rlvr/rlvr_math_l123_gold50.jsonl",
+      "source_repository": "hira_s_lite",
+      "source_path": "data_file/rlvr/rlvr_math_l123_gold50.jsonl",
+      "source_url": "https://huggingface.co/datasets/DigitalLearningGmbH/MATH-lighteval",
+      "source_counts": {
+        "unspecified": 1736
+      },
+      "fields": [
+        "answer",
+        "level",
+        "question",
+        "type"
+      ]
+    },
+    {
+      "path": "data/evaluation/math500.jsonl",
+      "records": 500,
+      "sha256": "d43d9ffad92c2b6ebbf5ce978e49499306405265450e985ab15bbc49974a0811",
+      "canonical_records_sha256": "577970b24150021026f2af650c46a312553d5705ff282eb1d16fb46997ce366b",
+      "materialize_as": "data_file/eval/math500.jsonl",
+      "source_repository": "hira_s_lite",
+      "source_path": "data_file/eval/math500.jsonl",
+      "source_url": "https://huggingface.co/datasets/HuggingFaceH4/MATH-500",
+      "source_counts": {
+        "MATH-500": 500
+      },
+      "fields": [
+        "answer",
+        "level",
+        "question",
+        "source"
+      ]
+    },
+    {
+      "path": "data/commonsense/train.jsonl.gz",
+      "records": 170300,
+      "sha256": "25e67e0a665fe5274af4d9dc238bf5c1d9db893067c8d0146f6b437dd61b61d3",
+      "canonical_records_sha256": "808ee918e4dd2e2c9e88b7b49e0bb83ec7e0527f5c47bc2fa9789a0f6d20b31c",
+      "materialize_as": "data_file/llm_adapt/commonsense_170k/train.json",
+      "source_repository": "hira_s",
+      "source_path": "data_file/llm_adapt/commonsense_170k/train.json",
+      "source_url": "https://github.com/AGI-Edgerunners/LLM-Adapters/tree/main/dataset",
+      "source_counts": {
+        "unspecified": 170300
+      },
+      "fields": [
+        "answer",
+        "input",
+        "instruction",
+        "output"
+      ]
+    },
+    {
+      "path": "data/commonsense/validation.jsonl.gz",
+      "records": 120,
+      "sha256": "a24bcbc90f45376057f8fe38541399fc34a4ec0e5842e9f605266d37b8d3bd19",
+      "canonical_records_sha256": "d5eccff31dc128de97fd58c92139f0eef51e17bb0af70206c7e96ce29c8b20a3",
+      "materialize_as": "data_file/llm_adapt/commonsense_170k/validation.json",
+      "source_repository": "hira_s",
+      "source_path": "data_file/llm_adapt/commonsense_170k/validation.json",
+      "source_url": "https://github.com/AGI-Edgerunners/LLM-Adapters/tree/main/dataset",
+      "source_counts": {
+        "unspecified": 120
+      },
+      "fields": [
+        "answer",
+        "input",
+        "instruction",
+        "output"
+      ]
+    },
+    {
+      "path": "data/evaluation/commonsense/boolq.jsonl.gz",
+      "records": 3270,
+      "sha256": "f67e51e40843e57c87062ec8e589606362cc4becfd2e1ab7b15906b0067e035a",
+      "canonical_records_sha256": "04f1d5765cbefd59b0608c381a1def2de2751c8787644c85c0120b340ffebb07",
+      "materialize_as": "data_file/llm_adapt/boolq/test.json",
+      "source_repository": "hira_s",
+      "source_path": "data_file/llm_adapt/boolq/test.json",
+      "source_url": "https://github.com/AGI-Edgerunners/LLM-Adapters/tree/main/dataset",
+      "source_counts": {
+        "unspecified": 3270
+      },
+      "fields": [
+        "answer",
+        "input",
+        "instruction",
+        "output"
+      ]
+    },
+    {
+      "path": "data/evaluation/commonsense/piqa.jsonl.gz",
+      "records": 1838,
+      "sha256": "c632fdd7575257eaf0e9b72ed505fd49057f8b6355f32cf198546a352958e319",
+      "canonical_records_sha256": "161b39986b67d6508e67ea4316c2f65873425bb60042be745a2907e8deac0e60",
+      "materialize_as": "data_file/llm_adapt/piqa/test.json",
+      "source_repository": "hira_s",
+      "source_path": "data_file/llm_adapt/piqa/test.json",
+      "source_url": "https://github.com/AGI-Edgerunners/LLM-Adapters/tree/main/dataset",
+      "source_counts": {
+        "unspecified": 1838
+      },
+      "fields": [
+        "answer",
+        "input",
+        "instruction",
+        "output"
+      ]
+    },
+    {
+      "path": "data/evaluation/commonsense/social_i_qa.jsonl.gz",
+      "records": 1954,
+      "sha256": "69c332bede358c5282e4b90e4e59dcbb877e8439871d61ece1f2ec640ed85e3e",
+      "canonical_records_sha256": "a2fef923b550d725ba180c2f0154e9ba0b3838addfb8bbc786d9df173a62cfd7",
+      "materialize_as": "data_file/llm_adapt/social_i_qa/test.json",
+      "source_repository": "hira_s",
+      "source_path": "data_file/llm_adapt/social_i_qa/test.json",
+      "source_url": "https://github.com/AGI-Edgerunners/LLM-Adapters/tree/main/dataset",
+      "source_counts": {
+        "unspecified": 1954
+      },
+      "fields": [
+        "answer",
+        "input",
+        "instruction",
+        "output"
+      ]
+    },
+    {
+      "path": "data/evaluation/commonsense/hellaswag.jsonl.gz",
+      "records": 10042,
+      "sha256": "5bd392a3930ff44e871804dbfb80e34e09c1a02493614b88a386f6cbb6eb12de",
+      "canonical_records_sha256": "e14fb67209e41b52d53651b0c9b53fcd2ffbcccc6dc32f73952d1c254bdc7b1b",
+      "materialize_as": "data_file/llm_adapt/hellaswag/test.json",
+      "source_repository": "hira_s",
+      "source_path": "data_file/llm_adapt/hellaswag/test.json",
+      "source_url": "https://github.com/AGI-Edgerunners/LLM-Adapters/tree/main/dataset",
+      "source_counts": {
+        "unspecified": 10042
+      },
+      "fields": [
+        "answer",
+        "input",
+        "instruction",
+        "output"
+      ]
+    },
+    {
+      "path": "data/evaluation/commonsense/winogrande.jsonl.gz",
+      "records": 1267,
+      "sha256": "2b75d6e8c4bf23292f470ae7cf22b8817246bc7de714cd9c21bbb50883e7448c",
+      "canonical_records_sha256": "542bc229525a4bb9e2007b2592a162e190a809ba0ca36af168bb478159f7fb79",
+      "materialize_as": "data_file/llm_adapt/winogrande/test.json",
+      "source_repository": "hira_s",
+      "source_path": "data_file/llm_adapt/winogrande/test.json",
+      "source_url": "https://github.com/AGI-Edgerunners/LLM-Adapters/tree/main/dataset",
+      "source_counts": {
+        "unspecified": 1267
+      },
+      "fields": [
+        "answer",
+        "input",
+        "instruction",
+        "output"
+      ]
+    },
+    {
+      "path": "data/evaluation/commonsense/ARC-Easy.jsonl.gz",
+      "records": 2376,
+      "sha256": "c3d2288b5464b77ed3facf3d7b952ad06bd46b1d0989142bd2da37a57c4a40a2",
+      "canonical_records_sha256": "d2d88cbbd02080a8133575cbb09436bcf24a1d9f62fae293ae8372dc630839ec",
+      "materialize_as": "data_file/llm_adapt/ARC-Easy/test.json",
+      "source_repository": "hira_s",
+      "source_path": "data_file/llm_adapt/ARC-Easy/test.json",
+      "source_url": "https://github.com/AGI-Edgerunners/LLM-Adapters/tree/main/dataset",
+      "source_counts": {
+        "unspecified": 2376
+      },
+      "fields": [
+        "answer",
+        "input",
+        "instruction",
+        "output"
+      ]
+    },
+    {
+      "path": "data/evaluation/commonsense/ARC-Challenge.jsonl.gz",
+      "records": 1172,
+      "sha256": "116dba0c5ae70bea18b333826e5c3ff0113bbe4851599b552193c09ac90dd266",
+      "canonical_records_sha256": "b7170b5e0045f8d4c83ab8d7a6b09779eabc681d750e538d05e0a5ecd2648073",
+      "materialize_as": "data_file/llm_adapt/ARC-Challenge/test.json",
+      "source_repository": "hira_s",
+      "source_path": "data_file/llm_adapt/ARC-Challenge/test.json",
+      "source_url": "https://github.com/AGI-Edgerunners/LLM-Adapters/tree/main/dataset",
+      "source_counts": {
+        "unspecified": 1172
+      },
+      "fields": [
+        "answer",
+        "input",
+        "instruction",
+        "output"
+      ]
+    },
+    {
+      "path": "data/evaluation/commonsense/openbookqa.jsonl.gz",
+      "records": 500,
+      "sha256": "8e6570c8f4c254a9fa90290294adce71dbd16c2d142198cd19fdfe71b83ffb90",
+      "canonical_records_sha256": "f99c9f9ddf89f8f95fcc38cc6e4da5082dbfc1b9239e9b4f0ff64d4c0eea592e",
+      "materialize_as": "data_file/llm_adapt/openbookqa/test.json",
+      "source_repository": "hira_s",
+      "source_path": "data_file/llm_adapt/openbookqa/test.json",
+      "source_url": "https://github.com/AGI-Edgerunners/LLM-Adapters/tree/main/dataset",
+      "source_counts": {
+        "unspecified": 500
+      },
+      "fields": [
+        "answer",
+        "input",
+        "instruction",
+        "output"
+      ]
+    }
+  ]
+}
