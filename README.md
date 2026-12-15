@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://arxiv.org/abs/2612.11315"><img alt="arXiv 2612.11315" src="https://img.shields.io/badge/arXiv-2612.11315-B31B1B?style=flat-square&logo=arxiv"></a>
-  <a href="https://hqsiswiliam.github.io/HaFT/">Interactive project page</a> ·
+  <a href="https://hqsiswiliam.github.io/HaFT/">Explore the Findings</a> ·
   <a href="#quickstart">Quickstart</a> ·
   <a href="#instruction-following">Instruction following</a> ·
   <a href="#downstream-tasks">Downstream tasks</a> ·
