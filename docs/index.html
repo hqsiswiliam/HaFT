@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HaFT · Hadamard Fine-Tuning</title><meta name="description" content="Explore the spectral structure of post-training updates and the results of Hadamard Fine-Tuning.">
+<link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./responsive.css"><script defer src="./data.js"></script><script defer src="./site.js"></script></head>
+<body><header class="shell nav"><a class="wordmark" href="#">HaFT<span>.</span></a><nav aria-label="Main"><a href="#spectrum">Spectrum</a><a href="#results">Results</a><a href="#reproduce">Reproduce</a></nav><a class="paper" href="https://arxiv.org/abs/2612.11315">Read the paper</a></header>
+<main>
+<section class="hero shell" id="spectrum">
+<div class="hero-copy"><p class="kicker"><span></span> HADAMARD FINE-TUNING</p>
+<h1>Power-law decay in <em>weight updates.</em></h1>
+<p class="intro">After Hadamard division, the strongest patterns in an update stand out and the rest fade quickly. Select a model to see how quickly they fade, then switch to numerical rank to see how many patterns remain significant.</p>
+<div class="actions"><a class="button dark" href="#results">Explore the results</a><a class="button light" href="#reproduce">Run HaFT</a></div>
+<div class="fact"><strong>42</strong><span>pretrained and post-trained<br>model pairs studied</span></div></div>
+<figure class="chart-panel">
+<div class="chart-top"><div><h2 id="spectrum-title">Estimated decay exponent</h2><p id="spectrum-axis">Linear scale</p></div><label class="visually-hidden" for="model">Model</label><select id="model"></select></div>
+<div id="spectrum-tabs" class="tabs" role="group" aria-label="Spectrum metric"></div>
+<div class="plot-wrap"><canvas id="chart" role="img" aria-label="Estimated decay exponent by transformation"></canvas></div>
+<div class="rank-values" id="rank-values" aria-live="polite"></div>
+<figcaption id="rank-summary">Select a model to compare its raw and rescaled updates.</figcaption>
+</figure></section>
+<section class="shell spectrum-explanation" aria-labelledby="decay-explanation">
+<h2 id="decay-explanation">Why the decay matters</h2>
+<p>Imagine sorting all the patterns in an update from strongest to weakest. A power law describes how quickly their strengths fall. With a decay exponent of 3, doubling the position in that list makes the pattern about one-eighth as strong. After dividing the update by powers of the original weights, a few strong patterns can describe most of the change. HaFT can learn those patterns with fewer trainable parameters.</p>
+</section>
+<section class="method"><div class="shell method-grid"><div><p class="kicker">THE PARAMETERIZATION</p><h2>Learn the compact part.</h2><p>HaFT freezes the pretrained weights. It learns two small factors and rescales their product elementwise to construct the update.</p></div>
+<div class="equation"><div aria-label="W prime equals W pre plus W pre to elementwise power k times A B transpose by Hadamard product">W′ <span>=</span> W<sub>pre</sub> <span>+</span> W<sub>pre</sub><sup>[k]</sup> <span>⊙</span> AB<sup>⊤</sup></div><p>⊙ is the elementwise product. Only <i>A</i> and <i>B</i> are trainable.</p></div></div></section>
+<section class="shell results" id="results"><p class="kicker">BENCHMARKS</p><h2>Compare held-out scores.</h2>
+<p>HaFT and full fine-tuning across the six models in the paper.</p>
+<div id="bench-tabs" class="tabs" aria-label="Benchmark"></div>
+<div class="bars-panel"><div class="chart-top"><div><h3 id="bench-title"></h3><p id="bench-note"></p></div><div class="legend"><span>Full fine-tuning</span><span>HaFT</span></div></div><div id="bars" aria-live="polite"></div></div></section>
+<section class="repro" id="reproduce"><div class="shell repro-grid"><div><p class="kicker">REPRODUCE</p><h2>Train and evaluate HaFT.</h2><p>The HaFT repository provides training, evaluation, and data preparation scripts.</p><div class="actions"><a class="button light" href="https://github.com/hqsiswiliam/HaFT">GitHub repository</a><a class="paper" href="https://arxiv.org/abs/2612.11315">arXiv:2612.11315</a></div></div>
+<div class="terminal"><div id="code-tabs" class="tabs" aria-label="Run commands"></div><pre><code id="command"></code></pre><button id="copy" type="button">Copy commands</button><p id="feedback" role="status"></p></div></div></section>
+</main><footer class="shell"><a class="wordmark" href="#">HaFT<span>.</span></a><p>Hadamard Fine-Tuning · Research project</p></footer></body></html>

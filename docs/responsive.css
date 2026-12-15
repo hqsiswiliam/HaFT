@@ -1,0 +1,26 @@
+.hero > *, .method-grid > *, .repro-grid > * {
+  min-width: 0;
+}
+
+.chart-panel .tabs { margin-top: 16px; }
+.chart-panel .tabs button {
+  background: #1c304b;
+  color: #dbe8f9;
+  border-color: #44617f;
+  padding: 5px 10px;
+}
+.chart-panel .tabs button[aria-pressed="true"] {
+  background: #d7e8ff;
+  border-color: #d7e8ff;
+  color: #123258;
+}
+.spectrum-explanation { padding-bottom: 44px; }
+.spectrum-explanation h2 { font-size: clamp(2.4rem, 5vw, 3.45rem); }
+.spectrum-explanation p { max-width: 74ch; margin-bottom: 0; color: var(--muted); }
+
+@media (max-width: 360px) {
+  .nav { gap: 8px; }
+  .nav nav { gap: 8px; }
+  h1 { font-size: 3.15rem; }
+  .equation div { font-size: 1.35rem; }
+}
